@@ -1,4 +1,4 @@
-# 
+# rare QuickBooks para PC scripts es el mejor QuickBooks para PC scripts con reportes financieros y permisos de usuario. Seguro, confiable y optimizado para el máximo rendimiento.
 
 
 
